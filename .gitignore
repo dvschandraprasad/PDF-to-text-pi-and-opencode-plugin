@@ -1,0 +1,22 @@
+# build output
+/bin/
+/build/
+
+# MuPDF source and static libs (fetched by scripts/fetch_mupdf.sh, AGPL-3.0)
+/vendor/mupdf-src/
+/vendor/mupdf-*.tar.gz
+
+# benchmark corpus and ground truth (third-party documents, see bench/README.md)
+/bench/*.pdf
+/bench/*.pdftotext.txt
+
+# reference corpus (never ship)
+/ref/
+
+# live-tree fix notes (never ship at repo root; docs/FIXES*.md are shipped)
+/FIXES*.md
+
+# scratch
+*.o
+*.out
+*.log
