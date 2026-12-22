@@ -297,17 +297,4 @@ The Pi test needs a local Pi install to load the extension. If Pi is not install
 
 This project uses the AGPL-3.0 license. See `LICENSE`. Page pictures use MuPDF, also AGPL-3.0. The bundled zlib files use the zlib license (see `vendor/zlib/LICENSE`).
 
-## Put it on GitHub
 
-Create a new empty repository on GitHub first. Then run these commands in this folder:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/YOUR-NAME/YOUR-REPO.git
-git push -u origin main
-```
-
-Replace `YOUR-NAME` and `YOUR-REPO` with your GitHub name and repository name.
